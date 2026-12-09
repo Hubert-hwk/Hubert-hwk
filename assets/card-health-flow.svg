@@ -1,0 +1,37 @@
+<svg width="412" height="156" viewBox="0 0 412 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="412" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <radialGradient id="spot" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(370 20) scale(160 110)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <style>
+    .s { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  </style>
+  <rect x="1" y="1" width="410" height="154" rx="14" fill="url(#cardBg)" />
+  <rect x="1" y="1" width="410" height="154" rx="14" fill="url(#spot)" />
+  <rect x="1" y="1" width="410" height="154" rx="14" stroke="#1E293B" stroke-width="1.2" />
+
+  <rect x="20" y="20" width="32" height="32" rx="8" fill="#064E3B" fill-opacity="0.6" stroke="#10B981" stroke-opacity="0.5" />
+  <text x="36" y="41" text-anchor="middle" class="s" font-size="16">🩺</text>
+
+  <text x="64" y="34" class="s" font-size="16" font-weight="700" fill="#F8FAFC">Health-Flow</text>
+  <text x="64" y="50" class="m" font-size="11" fill="#34D399">Flagship · Multimodal Medical AI</text>
+
+  <rect x="316" y="22" width="76" height="24" rx="12" fill="#064E3B" fill-opacity="0.5" stroke="#10B981" stroke-opacity="0.45" />
+  <text x="354" y="38" text-anchor="middle" class="m" font-size="11.5" font-weight="700" fill="#6EE7B7">★ 137</text>
+
+  <text x="20" y="80" class="s" font-size="12.5" fill="#CBD5E1">Coordinate-aware VLM report parsing, GraphRAG</text>
+  <text x="20" y="98" class="s" font-size="12.5" fill="#CBD5E1">triage, safety guardrails, Docker &amp; stdio MCP.</text>
+
+  <rect x="20" y="118" width="58" height="22" rx="6" fill="#1E293B" /><text x="49" y="133" text-anchor="middle" class="m" font-size="10.5" fill="#93C5FD">Python</text>
+  <rect x="84" y="118" width="64" height="22" rx="6" fill="#1E293B" /><text x="116" y="133" text-anchor="middle" class="m" font-size="10.5" fill="#6EE7B7">FastAPI</text>
+  <rect x="154" y="118" width="50" height="22" rx="6" fill="#1E293B" /><text x="179" y="133" text-anchor="middle" class="m" font-size="10.5" fill="#7DD3FC">React</text>
+  <rect x="210" y="118" width="46" height="22" rx="6" fill="#1E293B" /><text x="233" y="133" text-anchor="middle" class="m" font-size="10.5" fill="#C4B5FD">MCP</text>
+  <rect x="262" y="118" width="56" height="22" rx="6" fill="#1E293B" /><text x="290" y="133" text-anchor="middle" class="m" font-size="10.5" fill="#CBD5E1">Docker</text>
+</svg>

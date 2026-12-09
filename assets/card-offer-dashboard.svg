@@ -1,0 +1,35 @@
+<svg width="412" height="156" viewBox="0 0 412 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="412" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <radialGradient id="spot" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(370 20) scale(160 110)">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <style>
+    .s { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  </style>
+  <rect x="1" y="1" width="410" height="154" rx="14" fill="url(#cardBg)" />
+  <rect x="1" y="1" width="410" height="154" rx="14" fill="url(#spot)" />
+  <rect x="1" y="1" width="410" height="154" rx="14" stroke="#1E293B" stroke-width="1.2" />
+
+  <rect x="20" y="20" width="32" height="32" rx="8" fill="#0C4A6E" fill-opacity="0.6" stroke="#38BDF8" stroke-opacity="0.5" />
+  <text x="36" y="41" text-anchor="middle" class="s" font-size="16">📊</text>
+
+  <text x="64" y="34" class="s" font-size="16" font-weight="700" fill="#F8FAFC">offer-dashboard</text>
+  <text x="64" y="50" class="m" font-size="11" fill="#38BDF8">Static Decision Workbench</text>
+
+  <rect x="296" y="22" width="96" height="24" rx="12" fill="#0C4A6E" fill-opacity="0.6" stroke="#38BDF8" stroke-opacity="0.5" />
+  <text x="344" y="38" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#7DD3FC">Live Demo ↗</text>
+
+  <text x="20" y="80" class="s" font-size="12.5" fill="#CBD5E1">Offline Offer comparator with 2026 Beijing social</text>
+  <text x="20" y="98" class="s" font-size="12.5" fill="#CBD5E1">security, tax-expiry modeling &amp; 5D scoring.</text>
+
+  <rect x="20" y="118" width="52" height="22" rx="6" fill="#1E293B" /><text x="46" y="133" text-anchor="middle" class="m" font-size="10.5" fill="#7DD3FC">React</text>
+  <rect x="78" y="118" width="48" height="22" rx="6" fill="#1E293B" /><text x="102" y="133" text-anchor="middle" class="m" font-size="10.5" fill="#FDE047">Vite</text>
+  <rect x="132" y="118" width="84" height="22" rx="6" fill="#1E293B" /><text x="174" y="133" text-anchor="middle" class="m" font-size="10.5" fill="#A5B4FC">Zero-Backend</text>
+</svg>
