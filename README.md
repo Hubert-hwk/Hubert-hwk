@@ -47,14 +47,6 @@
 ### 📊 Metrics & Activity
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Hubert-hwk&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Hubert-hwk&show_icons=true&hide_border=true" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hubert-hwk&show_icons=true&hide_border=true" alt="GitHub Stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hubert-hwk&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hubert-hwk&layout=compact&hide_border=true" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hubert-hwk&layout=compact&hide_border=true" alt="Top Languages" />
-  </picture>
+  <img src="./assets/stats.svg" width="49%" alt="GitHub Stats" />
+  <img src="./assets/langs.svg" width="49%" alt="Top Languages" />
 </div>
